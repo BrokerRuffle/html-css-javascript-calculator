@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/J3tFyG2rZ2JHd0esc">
+  <a href="https://share.google/7yLl5S2fyeQHQLqHX">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-F57C00?style=for-the-badge&logo=google&labelColor=212121&color=FFA726" alt="Open the Guide" />
   </a>
 </div>
@@ -207,7 +207,7 @@ Host on GitHub Pages.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/J3tFyG2rZ2JHd0esc">
+  <a href="https://share.google/7yLl5S2fyeQHQLqHX">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-F57C00?style=for-the-badge&logo=google&labelColor=212121&color=FFA726" alt="Start the Guide" />
   </a>
 </div>
@@ -328,7 +328,7 @@ Yes — step-by-step.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/J3tFyG2rZ2JHd0esc">
+  <a href="https://share.google/7yLl5S2fyeQHQLqHX">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-F57C00?style=for-the-badge&logo=google&labelColor=212121&color=FFA726" alt="Open the Guide" />
   </a>
 </div>
